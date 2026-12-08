@@ -15,7 +15,7 @@
     "@next/font": "^14.2.15",
     "@radix-ui/react-slot": "^1.1.0",
     "@tabler/icons-react": "^3.24.0",
-    "@vercel/analytics": "^1.4.1",
+    "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^1.1.0",
     "babel-loader": "^9.2.1",
     "class-variance-authority": "^0.7.1",

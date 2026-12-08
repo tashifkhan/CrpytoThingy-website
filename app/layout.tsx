@@ -44,7 +44,11 @@ export default function RootLayout({
 			>
 				<Navbar />
 				{children}
-				<Analytics />
+				<Analytics
+					scriptSrc="/_va/script.js"
+					viewEndpoint="/_va/view"
+					eventEndpoint="/_va/event"
+				/>
 				<SpeedInsights />
 			</body>
 		</html>
